@@ -5,10 +5,14 @@
     box-sizing: border-box;
 }
 
+body{
+    background-color:#DBDDD8;
+}
+
 .buton{
     width: 100px;
     height: 25px;
-    background-color:skyblue;
+    background-color:#403022;
     border: 2px solid black;
     cursor: pointer;
 }
@@ -34,6 +38,7 @@ textarea::placeholder {
 }
 
 .header{
+    background-color: #A68D77;
     border: 2px solid black;
     display: flex;
     justify-content:space-between;
@@ -52,7 +57,7 @@ textarea::placeholder {
 
 .navegante{
     display: flex;
-    background-color:gainsboro;
+    background-color:#735840;
     width: 90vw;
     border: 2px solid black;
     justify-content:center;
@@ -67,7 +72,7 @@ textarea::placeholder {
 .bienvenida{
     border: 2px solid black;
     border-top: none;
-    background-color:darkgray;
+    background-color:#A68D77;
     display: flex;
     justify-content:center;
     align-items:center;
@@ -160,7 +165,7 @@ textarea::placeholder {
 
 
 .footer{
-    background-color:darkgray;
+    background-color:#735840;
     margin: 6px 0px 0px 0px;
     border: 2px solid black;
     display: flex;
